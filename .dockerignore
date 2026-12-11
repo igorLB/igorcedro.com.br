@@ -1,0 +1,9 @@
+# Keep repository metadata and operator documentation out of the public web root.
+.git
+.vscode
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose*.yml
+README.md
+todo.md

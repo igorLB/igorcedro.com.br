@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de privacidade da Ailin: acesso a e-mails e agenda, processamento por IA, armazenamento, revogação e exclusão.">
+  <title>Política de privacidade — Ailin</title>
+  <link rel="stylesheet" href="/ailin/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/ailin/" aria-label="Ailin, apresentação">ailin<span aria-hidden="true">.</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="/ailin/">Apresentação</a>
+        <a href="/ailin/privacy.html" aria-current="page">Privacidade</a>
+        <a href="/">Igor Cedro</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="shell policy-layout" tabindex="-1">
+    <aside class="policy-nav" aria-labelledby="indice">
+      <h2 id="indice">Nesta política</h2>
+      <ol>
+        <li><a href="#responsavel">Responsável</a></li>
+        <li><a href="#dados">Dados e finalidades</a></li>
+        <li><a href="#processamento">Processamento</a></li>
+        <li><a href="#armazenamento">Armazenamento e memória</a></li>
+        <li><a href="#retencao">Retenção e exclusão</a></li>
+        <li><a href="#revogacao">Revogação</a></li>
+        <li><a href="#uso-limitado">Uso Limitado e IA</a></li>
+        <li><a href="#paginas">Estas páginas</a></li>
+      </ol>
+    </aside>
+    <article class="policy">
+      <header>
+        <p class="eyebrow">Transparência no uso dos dados</p>
+        <h1>Política de privacidade</h1>
+        <p class="updated">Atualizada em <time datetime="2026-12-11">11 de dezembro de 2026</time>.</p>
+      </header>
+      <section id="responsavel" aria-labelledby="titulo-responsavel">
+        <h2 id="titulo-responsavel">Responsável e abrangência</h2>
+        <p>A Ailin é uma assistente pessoal privada administrada por <strong>Igor Cedro</strong>, seu único usuário. Ela atende a pedidos sobre contas do próprio Igor e contas que ele administra com autorização. Não oferece cadastro ou acesso ao público.</p>
+        <p>Esta política descreve o tratamento de dados nas consultas de e-mail e agenda, nas respostas correspondentes e nestas páginas informativas. Contato para dúvidas e solicitações: <a href="mailto:igorcedrolb@gmail.com">igorcedrolb@gmail.com</a>.</p>
+      </section>
+      <section id="dados" aria-labelledby="titulo-dados">
+        <h2 id="titulo-dados">Dados acessados e suas finalidades</h2>
+        <ul>
+          <li><strong>E-mails:</strong> identificadores de mensagens e conversas, remetentes, destinatários, assunto, datas, marcadores, trechos e, quando necessário ao pedido, o texto da mensagem. São usados para localizar informações, avaliar relevância e produzir respostas, resumos ou sugestões de texto para revisão de Igor.</li>
+          <li><strong>Agenda:</strong> dados dos compromissos consultados, como título, identificador, situação, início, fim e recorrência, além de intervalos ocupados ou disponíveis. São usados para responder sobre compromissos e disponibilidade.</li>
+          <li><strong>Autorização:</strong> credenciais e tokens OAuth necessários para manter o acesso às contas autorizadas.</li>
+          <li><strong>Interações e operação:</strong> pedidos, respostas, resultados de ferramentas, identificadores e registros técnicos necessários ao funcionamento, ao histórico e à segurança.</li>
+        </ul>
+        <p>O Gmail é acessado com o escopo <code>https://www.googleapis.com/auth/gmail.readonly</code>. A integração não envia, altera ou exclui mensagens. A busca devolve até dez resultados por consulta; a leitura encaminha à assistente texto limitado a 20.000 caracteres.</p>
+        <p>Anexos não são disponibilizados à assistente por essas ferramentas. Contudo, a leitura de uma mensagem pode baixar e analisar seu formato original no serviço de integração, inclusive partes que contêm anexos, antes de selecionar os campos enviados à assistente.</p>
+        <p>A integração do Google Calendar permite somente consultar eventos e disponibilidade. Ela usa as permissões de leitura de eventos e de consulta de horários livres/ocupados, sem criar, alterar ou excluir compromissos.</p>
+      </section>
+      <section id="processamento" aria-labelledby="titulo-processamento">
+        <h2 id="titulo-processamento">Processamento e serviços envolvidos</h2>
+        <p>O Google fornece os dados das contas autorizadas. O n8n, hospedado pelo responsável, executa as consultas e seleciona os campos retornados. O Hermes coordena a Ailin e usa os resultados para atender ao pedido.</p>
+        <p>Os pedidos e os dados necessários à resposta podem ser enviados à <strong>OpenAI, pela assinatura ChatGPT/Codex do plano Enterprise</strong>, para inferência de IA: analisar informações e gerar texto. A memória Hindsight também utiliza a <strong>API da OpenAI</strong> para extrair e consolidar as memórias permitidas. As respostas podem ser entregues ao proprietário pelo <strong>Telegram</strong>. Esses serviços podem processar dados fora do Brasil, conforme suas condições e infraestrutura.</p>
+        <p>O servidor administrado pelo responsável mantém o estado da aplicação. Cópias de segurança criptografadas podem ser armazenadas remotamente no <strong>Cloudflare R2</strong>. O tratamento por Google, OpenAI, Telegram e pelo serviço de armazenamento também está sujeito às condições aplicáveis de cada fornecedor.</p>
+        <p>O compartilhamento tem a finalidade de atender às funcionalidades descritas e proteger sua operação. A Ailin não oferece venda de dados, publicidade direcionada ou acesso de terceiros às contas conectadas.</p>
+      </section>
+      <section id="armazenamento" aria-labelledby="titulo-armazenamento">
+        <h2 id="titulo-armazenamento">Armazenamento, histórico, memória e backups</h2>
+        <p><strong>Credenciais:</strong> o n8n armazena as credenciais OAuth criptografadas. Elas não são fornecidas ao modelo de IA como conteúdo das consultas.</p>
+        <p><strong>Execuções de integração:</strong> o salvamento do conteúdo de execuções do n8n está desativado. Isso não elimina dados em processamento nem garante ausência de conteúdo em erros, registros técnicos, histórico de conversas ou serviços externos.</p>
+        <p><strong>Histórico:</strong> pedidos, resultados e respostas podem permanecer no histórico local da assistente e nas conversas do Telegram. Começar uma nova conversa não equivale a excluir os registros anteriores.</p>
+        <p><strong>Memória:</strong> a Ailin usa Hindsight como memória de longo prazo. Um controle específico impede que turnos que efetivamente usam as ferramentas de e-mail ou triagem sejam enviados ao fluxo automático de armazenamento dessa memória. Esse bloqueio não apaga o histórico, registros antigos ou dados em outros serviços; tampouco é uma exclusão geral das ferramentas explícitas de memória ou de turnos posteriores. Interações comuns mantêm seu tratamento de memória, que pode envolver serviços de IA.</p>
+        <p><strong>Triagem:</strong> quando usada, mantém registros operacionais privados, como identificadores, datas e decisões de classificação. Esse estado não armazena o assunto, o corpo da mensagem ou justificativas em texto livre, mas continua sendo dado privado.</p>
+        <p><strong>Backups:</strong> cópias criptografadas podem incluir históricos, estado operacional, memória e credenciais. Desativar o salvamento de execuções não remove dados que já existam nessas cópias.</p>
+      </section>
+      <section id="retencao" aria-labelledby="titulo-retencao">
+        <h2 id="titulo-retencao">Retenção e solicitação de exclusão</h2>
+        <p>Não há um prazo único de exclusão automática confirmado para toda a cadeia. A permanência de dados depende do tipo de registro, da configuração de cada serviço, das cópias de segurança e das ações de manutenção do responsável.</p>
+        <p><strong>OpenAI:</strong> a assinatura ChatGPT/Codex Enterprise utiliza a retenção padrão adotada pelo workspace, conforme as condições do plano e os controles administrativos aplicáveis. A retenção da API usada pelo Hindsight é tratada separadamente: por padrão, registros de monitoramento de abuso podem conter pedidos e respostas por até 30 dias, com exceções legais ou necessárias à proteção do serviço e de terceiros. Eventual estado de aplicação depende dos recursos e configurações utilizados. Consulte as <a href="https://openai.com/enterprise-privacy/">condições de privacidade Enterprise</a> e os <a href="https://developers.openai.com/api/docs/guides/your-data">controles de dados da API</a>. Essas condições não equivalem a retenção zero e não apagam as memórias ou históricos mantidos pela Ailin.</p>
+        <p>Para solicitar acesso, correção ou exclusão, envie uma mensagem para <a href="mailto:igorcedrolb@gmail.com">igorcedrolb@gmail.com</a>, indicando a conta ou interação envolvida e o que deseja remover. Não envie senhas ou tokens. O responsável verificará a legitimidade da solicitação e identificará os registros correspondentes nos sistemas sob seu controle.</p>
+        <p>A análise deve abranger separadamente histórico, estado operacional, eventuais memórias derivadas, mensagens no Telegram e cópias de segurança. Quando necessário, o responsável orientará a solicitação ao fornecedor que mantém os dados. A conclusão e as limitações da exclusão serão informadas pelo contato acima.</p>
+        <p>Cópias de segurança e registros sujeitos a obrigações aplicáveis podem exigir tratamento separado. Não se promete exclusão imediata em todas as cópias ou em sistemas de terceiros, nem um prazo de retenção que ainda não tenha sido confirmado.</p>
+      </section>
+      <section id="revogacao" aria-labelledby="titulo-revogacao">
+        <h2 id="titulo-revogacao">Como revogar o acesso Google</h2>
+        <p>Acesse <a href="https://myaccount.google.com/connections">as conexões da sua Conta Google</a>, selecione a integração correspondente à Ailin e remova o acesso. Repita o procedimento em cada conta que desejar desconectar.</p>
+        <p><strong>Revogar interrompe o acesso autorizado; não apaga dados já recebidos.</strong> Para tratar históricos, respostas, memórias ou backups existentes, use o procedimento de exclusão descrito nesta política. Revogar a Ailin também não exclui os e-mails e eventos originais da Conta Google.</p>
+      </section>
+      <section id="uso-limitado" aria-labelledby="titulo-uso-limitado">
+        <h2 id="titulo-uso-limitado">Uso Limitado das APIs Google e inteligência artificial</h2>
+        <p>O uso e a transferência de informações recebidas das APIs Google pela Ailin seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de <strong>Uso Limitado</strong>, e a <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">política de dados e desenvolvedores do Google Workspace</a>.</p>
+        <p>Dados Google e seus derivados destinam-se às consultas, respostas e resumos solicitados. Não se destinam a publicidade, comercialização de dados ou desenvolvimento, melhoria ou treinamento de modelos de IA ou aprendizado de máquina de uso geral. O acesso humano fica limitado ao uso autorizado pelo proprietário e às situações de segurança ou obrigação legal permitidas pelas políticas aplicáveis.</p>
+        <p><strong>Inferência e treinamento são usos diferentes.</strong> A Ailin utiliza os dados necessários para responder ao pedido, sem destiná-los ao treinamento de modelos de uso geral. O treinamento está desativado na conta Enterprise utilizada. A OpenAI também informa que dados Enterprise e da API não são usados para treinamento por padrão, salvo adesão explícita ao compartilhamento para essa finalidade.</p>
+        <p>A ausência de uso para treinamento não elimina o armazenamento ou processamento necessário à operação e à segurança dos serviços. Histórico, memória, retenção pelos fornecedores e backups seguem os tratamentos descritos nesta política.</p>
+      </section>
+      <section id="paginas" aria-labelledby="titulo-paginas">
+        <h2 id="titulo-paginas">Estas páginas e atualizações da política</h2>
+        <p>As páginas da Ailin são informativas, sem cadastro, formulários, scripts, fontes externas ou ferramentas de rastreamento incorporadas. Elas não definem cookies. O servidor e os serviços que entregam o site podem registrar informações técnicas de acesso, como endereço IP, data e página solicitada.</p>
+        <p>A política será atualizada quando houver mudanças relevantes no tratamento. Novos usos de dados Google exigem divulgação e, quando aplicável, novo consentimento antes de sua adoção. A data no início identifica esta versão.</p>
+        <p><a href="/ailin/">Voltar à apresentação da Ailin</a> · <a href="/">Visitar o site de Igor Cedro</a></p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Ailin · Igor Cedro</p>
+      <a href="mailto:igorcedrolb@gmail.com">Contato sobre privacidade</a>
+      <a href="/">Site de Igor Cedro</a>
+    </div>
+  </footer>
+</body>
+</html>
